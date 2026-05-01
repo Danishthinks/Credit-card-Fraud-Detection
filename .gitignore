@@ -4,7 +4,6 @@ backend/__pycache__/
 backend/*.pyc
 backend/fraudTrain.csv
 backend/fraudTest.csv
-backend/fraud_model.pkl
 frontend/dist/
 frontend/.vite/
 *.log
