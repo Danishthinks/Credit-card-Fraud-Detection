@@ -15,7 +15,7 @@ const DEFAULT_JSON = `{
   "merch_long": -118.2037
 }`
 
-const API_URL = 'http://127.0.0.1:8001/predict'
+const API_URL = 'http://127.0.0.1:8000/predict'
 
 function App() {
   const [jsonText, setJsonText] = useState(DEFAULT_JSON)
